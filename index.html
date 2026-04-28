@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Dado</title>
+</head>
+<body>
+  <title>Dado</title>
+
+  <style>
+    body {
+      font-family: Arial;
+      text-align: center;
+      background-color: lightpink;
+      color: white;
+      height: 100vh;
+      margin: 0;
+    }
+
+    .container {
+      margin-top: 100px;
+    }
+
+    button {
+      padding: 15px 30px;
+      font-size: 18px;
+      border: none;
+      border-radius: 10px;
+      background-color: #e6b5df;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background-color: #be28cc;
+      transform: scale(1.05);
+    }
+
+    #resultado {
+      margin-top: 30px;
+      font-size: 80px;
+      background: white;
+      color: black;
+      display: inline-block;
+      padding: 30px;
+      border-radius: 20px;
+      width: 100px;
+    }
+  </style>
+</head>
+
+
+
+  <h1>Rolar um Dado</h1>
+
+  <button onclick="rolarDado()">Rolar dado</button>
+
+  <h2 id="resultado">?</h2>
+
+  <script>
+    function rolarDado() {
+      let numero = Math.floor(Math.random() * 6) + 1;
+
+      let emojis = ["⚀","⚁","⚂","⚃","⚄","⚅"];
+
+      document.getElementById("resultado").textContent = emojis[numero - 1];
+    }
+  </script>
+
+</body>
+</html>
